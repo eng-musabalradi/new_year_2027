@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b18">
+  <meta name="description" content="تهنئة Eng. Musab Alradi بمناسبة حلول عام 2027">
+  <meta property="og:title" content="Happy New Year 2027 | Musab Alradi">
+  <meta property="og:description" content="عام جديد وأحلام أكبر وطموحات بلا حدود">
+  <title>Happy New Year 2027 | Eng. Musab Alradi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="grid-overlay"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Musab Alradi home">
+      <span class="brand-mark">MA</span>
+      <span>ENG. MUSAB ALRADI<small>TECHNOLOGY • INNOVATION • FUTURE</small></span>
+    </a>
+    <span class="edition"><i></i> NEW YEAR EDITION / 2027</span>
+  </header>
+
+  <main class="hero">
+    <div class="eyebrow"><span class="eyebrow-line"></span> A NEW CHAPTER BEGINS <span class="eyebrow-line"></span></div>
+    <div class="year-wrap"><div class="year-glow"></div><h1 class="year">2027</h1></div>
+    <div class="gold-rule"><span></span></div>
+    <p class="intro">عام جديد... <em>وأحلام أكبر</em></p>
+    <h2 class="headline">كل عام وأنتم <span>بخير</span> 💙</h2>
+    <p class="subheadline">عام يحمل فرصاً جديدة وطموحات لا تعرف الحدود</p>
+
+    <section class="message glass">
+      <div class="corner corner-tl"></div><div class="corner corner-br"></div>
+      <p>مع إشراقة عام 2027 أتمنى لكم عاماً مليئاً بالفرح والنجاح والإنجازات.</p>
+      <p>شكراً لكل صديق وزميل كان جزءاً من رحلتي ولكل من شاركني لحظة جميلة أو قدم لي دعماً أو ترك أثراً طيباً في حياتي.</p>
+      <p>أتمنى لكم ولأحبابكم دوام الصحة والسعادة والتوفيق في كل خطوة.</p>
+      <strong>لنصنع معاً عاماً استثنائياً مليئاً بالإنجازات! ✨</strong>
+    </section>
+
+    <div class="wish-row">
+      <span>✦ السعادة</span><span>✦ النجاح</span><span>✦ المحبة</span><span>✦ الطموح</span><span>✦ الإنجاز</span>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="celebrateBtn">🎆 احتفل معي</button>
+      <button class="btn btn-glass" id="musicBtn" aria-pressed="false">♫ تشغيل الموسيقى</button>
+      <button class="btn btn-glass" id="downloadBtn">↓ تحميل بطاقة PNG</button>
+      <button class="btn btn-glass" id="qrBtn">▦ رمز المشاركة QR</button>
+    </div>
+
+    <div class="signature">
+      <span>مع أطيب الأمنيات والمحبة</span>
+      <b>ENG. MUSAB ALRADI</b>
+      <small>ENGINEERING THE DIGITAL FUTURE</small>
+    </div>
+  </main>
+
+  <footer>© 2027 MUSAB ALRADI <span>•</span> MADE WITH 💙</footer>
+
+  <div class="modal" id="qrModal" aria-hidden="true">
+    <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+      <button class="modal-close" id="closeQr" aria-label="إغلاق">×</button>
+      <div class="modal-kicker">SHARE THE MOMENT</div>
+      <h3 id="qrTitle">شارك لحظات 2027</h3>
+      <p>امسح الرمز لفتح صفحة التهنئة على جهاز آخر.</p>
+      <div id="qrcode" class="qr-code"></div>
+      <small id="qrHint">ارفع الصفحة إلى الإنترنت أولاً ليعمل الرمز مع الآخرين.</small>
+      <button class="btn btn-primary modal-copy" id="copyLinkBtn">نسخ رابط الصفحة</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
